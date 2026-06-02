@@ -1,0 +1,206 @@
+Exercício 1
+
+programa
+
+{
+
+	funcao inicio()
+
+	{
+
+		real numero1, numero2, resultado
+
+		inteiro opcao
+
+
+
+		escreva("digite o primeiro número: ")
+
+		leia(numero1)
+
+
+
+		escreva("digite o segundo número: ")
+
+		leia(numero2)
+
+		escreva("1 - Soma\n")
+
+		escreva("2 - Subtração\n")
+
+		escreva("3 - Multiplicação\n")
+
+		escreva("4 - Divisão\n")
+
+		escreva("Escolha uma opção: ")
+
+		leia(opcao)
+
+
+
+		escolha(opcao)
+
+		{
+
+			caso 1:
+
+				resultado = numero1 + numero2
+
+				escreva("Resultado: ", resultado)
+
+				pare
+
+
+
+			caso 2:
+
+				resultado = numero1 - numero2
+
+				escreva("resultado: ", resultado)
+
+				pare
+
+
+
+			caso 3:
+
+				resultado = numero1 * numero2
+
+				escreva("resultado: ", resultado)
+
+				pare
+
+
+
+			caso 4:
+
+				// Verifica se o divisor é zero
+
+				se(numero2 != 0)
+
+				{
+
+					resultado = numero1 / numero2
+
+					escreva("resultado: ", resultado)
+
+				}
+
+				senao
+
+				{
+
+					escreva(" não é possível dividir por zero.")
+
+				}
+
+				pare
+
+
+
+			caso contrario:
+
+				escreva("Opção invalada.")
+
+		}
+
+	}
+
+}
+
+
+
+Exercício 2
+
+programa
+
+{
+
+	funcao inicio()
+
+	{
+
+		inteiro numero
+
+
+
+		escreva("digite um número inteiro positivo: ")
+
+		leia(numero)
+
+
+
+		escreva("\nTabuada do ", numero, "\n")
+
+
+
+		para(inteiro i = 1; i <= 10; i++)
+
+		{
+
+			escreva(numero, " x ", i, " = ", numero * i, "\n")
+
+		}
+
+	}
+
+}
+
+
+
+Exercício 3
+
+programa
+
+{
+
+	funcao inicio()
+
+	{
+
+		cadeia senhaCorreta = "8810"
+
+		cadeia senhaDigitada
+
+
+
+		escreva("digite a senha: ")
+
+		leia(senhaDigitada)
+
+
+
+		enquanto(senhaDigitada != senhaCorreta)
+
+		{
+
+			escreva("senha incorreta tente novamente.\n")
+
+
+
+			escreva("Digite a senha: ")
+
+			leia(senhaDigitada)
+
+		}
+
+
+
+		escreva("Acesso liberado")
+
+	}
+
+} 
+
+https://github.com/Borges011/portfolio3---versionamento
+
+
+Uma branch é uma versão separada do projeto principal. É como se você fizesse uma copia do projeto pra testar coisas novas sem correr o risco de estragar o que já tá funcionando.
+Ela serve pra facilitar a vida dos programadores. Ao inves de todo mundo mexer no mesmo lugar e causar um problema, cada pessoa cria sua branch e trabalha nela normalmente.
+As branches são muito usadas porque ajudam a evitar erros no projeto principal. Se alguma coisa der errado, o problema fica só naquela branch e não afeta o resto do sistema.
+Um exemplo real é quando um sistema de login dá bug. Por exemplo, os usuarios não conseguem entrar na conta. O programador pode criar uma branch só pra arrumar esse erro sem mexer no sistema que tá rodando. Depois que tudo for testado a correção é colocada no projeto principal.
+Outro exemplo é quando uma empresa quer adicionar uma função nova. Como, colocar pagamento por PIX em uma loja online. Em vez de fazer isso direto no código principal é criada uma branch pra desenvolver e testar tudo antes.
+O terceiro exemplo é quando varias pessoas estão trabalhando juntas. Um programador pode estar mudando o visual do site enquanto outro tá criando uma tela nova de cadastro. Cada um usa sua branch e depois junta tudo no final.
+
+Então as branches são muito importantes porque deixam o trabalho mais organizado, evitam varios problemas e ajudam a equipe a trabalhar ao mesmo tempo sem ficar atrapalhando o projeto dos outros.
+
